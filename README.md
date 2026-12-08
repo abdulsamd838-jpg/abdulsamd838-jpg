@@ -1,9 +1,4 @@
-## Hi there 👋
-
-<!--
-**abdulsamd838-jpg/abdulsamd838-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you star# 💫 About Me:
+# 💫 About Me:
 Studying Software Engineering at Salim Habib University.<br><br>💻 Interested in Software Development and Web Development.<br><br>🌱 Currently learning Data Structures & Algorithms.<br><br>🔭 Working on academic and personal software projects.<br><br>🎬 Freelance Video Editor since 2022.<br><br>🎯 Always exploring new technologies and improving my skills.
 
 
@@ -17,14 +12,4 @@ Studying Software Engineering at Salim Habib University.<br><br>💻 Interested 
 ---
 [![](https://komarev.com/ghpvc/?username=Abdul samad&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->ted:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
